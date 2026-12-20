@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">续费簿</string>
+    <string name="channel_name">续费提醒</string>
+    <string name="channel_desc">在网站会员到期前提醒你</string>
+</resources>
